@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShoeHaven - Premium Shoes Online</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 100px 0;
+            animation: fadeIn 2s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        .carousel-item {
+            transition: transform 0.6s ease-in-out;
+        }
+        .fade-in {
+            animation: fadeInUp 1s ease-out;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .btn-custom {
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .btn-custom:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">ShoeHeaven</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold">Step into Style</h1>
+                    <p class="lead">Discover the latest trends in premium footwear. Comfort meets fashion at ShoeHaven.</p>
+                    <a href="#products" class="btn btn-light btn-lg btn-custom">Shop Now</a>
+                </div>
+                <div class="col-lg-6">
+                    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="C:\Users\asp.APTECHNN2\Desktop\Raem\loaferss.jpg" class="d-block w-100 rounded" alt="Loafers">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="C:\Users\asp.APTECHNN2\Desktop\Raem\5882356289.webp" class="d-block w-100 rounded" alt="Boots">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="C:\Users\asp.APTECHNN2\Desktop\Raem\peshawari-chappal-for-men-ft-950-349.webp" class="d-block w-100 rounded" alt="Sandals">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="products" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fade-in">Featured Shoes</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="C:\Users\asp.APTECHNN2\Desktop\Raem\men-s-jogflow-100-1-running-shoes-black-grey-kalenji-8733464.jpg" class="card-img-top" alt="Running Shoes">
+                        <div class="card-body">
+                            <h5 class="card-title">Running Shoes</h5>
+                            <p class="card-text">Lightweight and comfortable for your daily runs.</p>
+                            <a href="#" class="btn btn-primary btn-custom">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="C:\Users\asp.APTECHNN2\Desktop\Raem\cecdd9423575eb44b155ea5faf764e6f.jpg" class="card-img-top" alt="Casual Boots">
+                        <div class="card-body">
+                            <h5 class="card-title">Casual Boots</h5>
+                            <p class="card-text">Stylish boots perfect for any occasion.</p>
+                            <a href="#" class="btn btn-primary btn-custom">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="C:\Users\asp.APTECHNN2\Desktop\Raem\2_72e00c8e-2563-4153-b1a5-7256ba7417b1.webp" class="card-img-top" alt="High Heels">
+                        <div class="card-body">
+                            <h5 class="card-title">Cat Shoes</h5>
+                            <p class="card-text">Hicking Boots</p>
+                            <a href="#" class="btn btn-primary btn-custom">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 fade-in">
+                    <h2>About ShoeHaven</h2>
+                    <p>At ShoeHaven, we believe that the right pair of shoes can transform your day. From athletic sneakers to formal wear, we offer a wide range of high-quality footwear for men, women, and kids. Our commitment to comfort, style, and sustainability makes us your go-to destination for shoes.</p>
+                </div>
+                <div class="col-lg-6">
+                    <img src="C:\Users\asp.APTECHNN2\Desktop\Raem\Men-8-Nelson_540x.webp" class="img-fluid rounded" alt="About Us">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact" class="py-5 bg-dark text-white">
+        <div class="container">
+            <h2 class="text-center mb-5 fade-in">Contact Us</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Get in Touch</h4>
+                    <p>Email: info@shoehaven.com</p>
+                    <p>Phone: (123) 456-7890</p>
+                    <p>Address: 123 Shoe Street, City, State 12345</p>
+                </div>
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-custom">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="bg-secondary text-white py-3">
+        <div class="container text-center">
+            <p>&copy; 2023 ShoeHaven. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
